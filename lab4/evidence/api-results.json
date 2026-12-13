@@ -1,0 +1,796 @@
+[
+  [
+    "GET",
+    "/api/categories",
+    200,
+    "application/json",
+    {
+      "data": [
+        {
+          "id": 1,
+          "name": "Кросовер",
+          "slug": "crossover"
+        },
+        {
+          "id": 2,
+          "name": "Седан",
+          "slug": "sedan"
+        },
+        {
+          "id": 3,
+          "name": "Хетчбек",
+          "slug": "hatchback"
+        },
+        {
+          "id": 4,
+          "name": "Універсал",
+          "slug": "wagon"
+        }
+      ]
+    }
+  ],
+  [
+    "GET",
+    "/api/products",
+    200,
+    "application/json",
+    {
+      "data": [
+        {
+          "id": 1,
+          "slug": "terra-x-city",
+          "title": "Terra X City",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "355787.00",
+          "currency": "₴",
+          "short_description": "2019 · 18 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Богдан Олексійович Антоненко",
+          "contact_phone": "+380 00 376 26 00",
+          "contact_email": "terra-x-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-31",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Бензин",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 2,
+          "slug": "aurora-s-city",
+          "title": "Aurora S City",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "254096.00",
+          "currency": "₴",
+          "short_description": "2021 · 47 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Ніна Йосипівна Васильчук",
+          "contact_phone": "+380 00 896 94 01",
+          "contact_email": "aurora-s-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-25",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Гібрид",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 3,
+          "slug": "volt-e-city",
+          "title": "Volt E City",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "1112544.00",
+          "currency": "₴",
+          "short_description": "2019 · 82 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Середа Раїса Петрівна",
+          "contact_phone": "+380 00 525 37 97",
+          "contact_email": "volt-e-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-11-11",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Гібрид",
+            "Пробіг": "82 000 км"
+          }
+        },
+        {
+          "id": 4,
+          "slug": "aurora-touring-city",
+          "title": "Aurora Touring City",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "1430310.00",
+          "currency": "₴",
+          "short_description": "2023 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Георгій Олексійович Іванченко",
+          "contact_phone": "+380 00 834 97 28",
+          "contact_email": "aurora-touring-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-22",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 5,
+          "slug": "terra-x-tour",
+          "title": "Terra X Tour",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "555289.00",
+          "currency": "₴",
+          "short_description": "2021 · 18 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Мельниченко Ірина Анатоліївна",
+          "contact_phone": "+380 00 431 22 23",
+          "contact_email": "terra-x-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-19",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Гібрид",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 6,
+          "slug": "aurora-s-tour",
+          "title": "Aurora S Tour",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "908898.00",
+          "currency": "₴",
+          "short_description": "2023 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Василенко Інна Євгеніївна",
+          "contact_phone": "+380 00 169 70 23",
+          "contact_email": "aurora-s-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-14",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 7,
+          "slug": "volt-e-tour",
+          "title": "Volt E Tour",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "334970.00",
+          "currency": "₴",
+          "short_description": "2023 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Павлюк Олексій Янович",
+          "contact_phone": "+380 00 452 43 00",
+          "contact_email": "volt-e-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-25",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 8,
+          "slug": "aurora-touring-tour",
+          "title": "Aurora Touring Tour",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "929933.00",
+          "currency": "₴",
+          "short_description": "2017 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Кравчук Богдан Анатолійович",
+          "contact_phone": "+380 00 313 08 07",
+          "contact_email": "aurora-touring-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-25",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 9,
+          "slug": "terra-x-prime",
+          "title": "Terra X Prime",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "1124351.00",
+          "currency": "₴",
+          "short_description": "2019 · 47 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Шинкаренко Владислав Янович",
+          "contact_phone": "+380 00 633 89 61",
+          "contact_email": "terra-x-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-13",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Гібрид",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 10,
+          "slug": "aurora-s-prime",
+          "title": "Aurora S Prime",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "276324.00",
+          "currency": "₴",
+          "short_description": "2021 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Ярослава Олександрівна Мельниченко",
+          "contact_phone": "+380 00 231 39 61",
+          "contact_email": "aurora-s-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-30",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 11,
+          "slug": "volt-e-prime",
+          "title": "Volt E Prime",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "413843.00",
+          "currency": "₴",
+          "short_description": "2017 · 82 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Захарчук Ярослава Тарасівна",
+          "contact_phone": "+380 00 155 40 99",
+          "contact_email": "volt-e-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-24",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Гібрид",
+            "Пробіг": "82 000 км"
+          }
+        },
+        {
+          "id": 12,
+          "slug": "aurora-touring-prime",
+          "title": "Aurora Touring Prime",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "964780.00",
+          "currency": "₴",
+          "short_description": "2017 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Панасюк Артем Йосипович",
+          "contact_phone": "+380 00 984 25 58",
+          "contact_email": "aurora-touring-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-11-07",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        }
+      ]
+    }
+  ],
+  [
+    "POST",
+    "/api/categories",
+    201,
+    "application/json",
+    {
+      "data": {
+        "id": 7,
+        "name": "Тестова категорія",
+        "slug": "test-lab4"
+      }
+    }
+  ],
+  [
+    "GET",
+    "/api/categories/7",
+    200,
+    "application/json",
+    {
+      "data": {
+        "id": 7,
+        "name": "Тестова категорія",
+        "slug": "test-lab4"
+      }
+    }
+  ],
+  [
+    "POST",
+    "/api/products",
+    201,
+    "application/json",
+    {
+      "data": {
+        "id": 15,
+        "slug": "test-lab4-car",
+        "title": "Тестовий автомобіль",
+        "category_id": 7,
+        "category": "Тестова категорія",
+        "operation": "Продаж",
+        "price": "100000.00",
+        "currency": "₴",
+        "short_description": "Тестовий автомобіль",
+        "description": "Перевірка лабораторної роботи.",
+        "image_url": "http://localhost:8081/images/catalog-atlas.png",
+        "contact_name": "Тестовий продавець",
+        "contact_phone": "+380 00 000 00 00",
+        "contact_email": "example@example.org",
+        "status": "Активне",
+        "published_at": "2026-11-30",
+        "attributes": {
+          "Рік": 2023,
+          "Пробіг": "0 км"
+        }
+      }
+    }
+  ],
+  [
+    "GET",
+    "/api/products/15",
+    200,
+    "application/json",
+    {
+      "data": {
+        "id": 15,
+        "slug": "test-lab4-car",
+        "title": "Тестовий автомобіль",
+        "category_id": 7,
+        "category": "Тестова категорія",
+        "operation": "Продаж",
+        "price": "100000.00",
+        "currency": "₴",
+        "short_description": "Тестовий автомобіль",
+        "description": "Перевірка лабораторної роботи.",
+        "image_url": "http://localhost:8081/images/catalog-atlas.png",
+        "contact_name": "Тестовий продавець",
+        "contact_phone": "+380 00 000 00 00",
+        "contact_email": "example@example.org",
+        "status": "Активне",
+        "published_at": "2026-11-30",
+        "attributes": {
+          "Рік": 2023,
+          "Пробіг": "0 км"
+        }
+      }
+    }
+  ],
+  [
+    "PATCH",
+    "/api/products/15",
+    200,
+    "application/json",
+    {
+      "data": {
+        "id": 15,
+        "slug": "test-lab4-car",
+        "title": "Тестовий автомобіль",
+        "category_id": 7,
+        "category": "Тестова категорія",
+        "operation": "Продаж",
+        "price": "120000.50",
+        "currency": "₴",
+        "short_description": "Тестовий автомобіль",
+        "description": "Перевірка лабораторної роботи.",
+        "image_url": "http://localhost:8081/images/catalog-atlas.png",
+        "contact_name": "Тестовий продавець",
+        "contact_phone": "+380 00 000 00 00",
+        "contact_email": "example@example.org",
+        "status": "Активне",
+        "published_at": "2026-11-30",
+        "attributes": {
+          "Рік": 2023,
+          "Пробіг": "0 км"
+        }
+      }
+    }
+  ],
+  [
+    "PATCH",
+    "/api/products/15",
+    422,
+    "application/json",
+    {
+      "message": "The price field must be at least 0.",
+      "errors": {
+        "price": [
+          "The price field must be at least 0."
+        ]
+      }
+    }
+  ],
+  [
+    "GET",
+    "/api/products/999999",
+    404,
+    "application/json",
+    {
+      "message": "Ресурс не знайдено."
+    }
+  ],
+  [
+    "DELETE",
+    "/api/categories/7",
+    409,
+    "application/json",
+    {
+      "message": "Категорія містить автомобілі. Спочатку видаліть їх."
+    }
+  ],
+  [
+    "DELETE",
+    "/api/products/15",
+    204,
+    null,
+    null
+  ],
+  [
+    "DELETE",
+    "/api/categories/7",
+    204,
+    null,
+    null
+  ],
+  [
+    "GET",
+    "/api/products",
+    200,
+    "application/json",
+    {
+      "data": [
+        {
+          "id": 1,
+          "slug": "terra-x-city",
+          "title": "Terra X City",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "355787.00",
+          "currency": "₴",
+          "short_description": "2019 · 18 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Богдан Олексійович Антоненко",
+          "contact_phone": "+380 00 376 26 00",
+          "contact_email": "terra-x-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-31",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Бензин",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 2,
+          "slug": "aurora-s-city",
+          "title": "Aurora S City",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "254096.00",
+          "currency": "₴",
+          "short_description": "2021 · 47 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Ніна Йосипівна Васильчук",
+          "contact_phone": "+380 00 896 94 01",
+          "contact_email": "aurora-s-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-25",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Гібрид",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 3,
+          "slug": "volt-e-city",
+          "title": "Volt E City",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "1112544.00",
+          "currency": "₴",
+          "short_description": "2019 · 82 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Середа Раїса Петрівна",
+          "contact_phone": "+380 00 525 37 97",
+          "contact_email": "volt-e-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-11-11",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Гібрид",
+            "Пробіг": "82 000 км"
+          }
+        },
+        {
+          "id": 4,
+          "slug": "aurora-touring-city",
+          "title": "Aurora Touring City",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "1430310.00",
+          "currency": "₴",
+          "short_description": "2023 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Георгій Олексійович Іванченко",
+          "contact_phone": "+380 00 834 97 28",
+          "contact_email": "aurora-touring-city@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-22",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 5,
+          "slug": "terra-x-tour",
+          "title": "Terra X Tour",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "555289.00",
+          "currency": "₴",
+          "short_description": "2021 · 18 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Мельниченко Ірина Анатоліївна",
+          "contact_phone": "+380 00 431 22 23",
+          "contact_email": "terra-x-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-19",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Гібрид",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 6,
+          "slug": "aurora-s-tour",
+          "title": "Aurora S Tour",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "908898.00",
+          "currency": "₴",
+          "short_description": "2023 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Василенко Інна Євгеніївна",
+          "contact_phone": "+380 00 169 70 23",
+          "contact_email": "aurora-s-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-14",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 7,
+          "slug": "volt-e-tour",
+          "title": "Volt E Tour",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "334970.00",
+          "currency": "₴",
+          "short_description": "2023 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Павлюк Олексій Янович",
+          "contact_phone": "+380 00 452 43 00",
+          "contact_email": "volt-e-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-10-25",
+          "attributes": {
+            "Рік": 2023,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 8,
+          "slug": "aurora-touring-tour",
+          "title": "Aurora Touring Tour",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "929933.00",
+          "currency": "₴",
+          "short_description": "2017 · 18 000 км · Дизель",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Кравчук Богдан Анатолійович",
+          "contact_phone": "+380 00 313 08 07",
+          "contact_email": "aurora-touring-tour@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-25",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Дизель",
+            "Пробіг": "18 000 км"
+          }
+        },
+        {
+          "id": 9,
+          "slug": "terra-x-prime",
+          "title": "Terra X Prime",
+          "category_id": 1,
+          "category": "Кросовер",
+          "operation": "Продаж",
+          "price": "1124351.00",
+          "currency": "₴",
+          "short_description": "2019 · 47 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Шинкаренко Владислав Янович",
+          "contact_phone": "+380 00 633 89 61",
+          "contact_email": "terra-x-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-13",
+          "attributes": {
+            "Рік": 2019,
+            "Пальне": "Гібрид",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 10,
+          "slug": "aurora-s-prime",
+          "title": "Aurora S Prime",
+          "category_id": 2,
+          "category": "Седан",
+          "operation": "Продаж",
+          "price": "276324.00",
+          "currency": "₴",
+          "short_description": "2021 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Ярослава Олександрівна Мельниченко",
+          "contact_phone": "+380 00 231 39 61",
+          "contact_email": "aurora-s-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-30",
+          "attributes": {
+            "Рік": 2021,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        },
+        {
+          "id": 11,
+          "slug": "volt-e-prime",
+          "title": "Volt E Prime",
+          "category_id": 3,
+          "category": "Хетчбек",
+          "operation": "Продаж",
+          "price": "413843.00",
+          "currency": "₴",
+          "short_description": "2017 · 82 000 км · Гібрид",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Захарчук Ярослава Тарасівна",
+          "contact_phone": "+380 00 155 40 99",
+          "contact_email": "volt-e-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-09-24",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Гібрид",
+            "Пробіг": "82 000 км"
+          }
+        },
+        {
+          "id": 12,
+          "slug": "aurora-touring-prime",
+          "title": "Aurora Touring Prime",
+          "category_id": 4,
+          "category": "Універсал",
+          "operation": "Продаж",
+          "price": "964780.00",
+          "currency": "₴",
+          "short_description": "2017 · 47 000 км · Бензин",
+          "description": "Автомобіль з клімат-контролем, камерою заднього огляду та комплектом зимових шин.",
+          "image_url": "http://localhost:8081/images/catalog-atlas.png",
+          "contact_name": "Панасюк Артем Йосипович",
+          "contact_phone": "+380 00 984 25 58",
+          "contact_email": "aurora-touring-prime@example.org",
+          "status": "Активне",
+          "published_at": "2026-11-07",
+          "attributes": {
+            "Рік": 2017,
+            "Пальне": "Бензин",
+            "Пробіг": "47 000 км"
+          }
+        }
+      ]
+    }
+  ],
+  [
+    "GET",
+    "/api/categories",
+    200,
+    "application/json",
+    {
+      "data": [
+        {
+          "id": 1,
+          "name": "Кросовер",
+          "slug": "crossover"
+        },
+        {
+          "id": 2,
+          "name": "Седан",
+          "slug": "sedan"
+        },
+        {
+          "id": 3,
+          "name": "Хетчбек",
+          "slug": "hatchback"
+        },
+        {
+          "id": 4,
+          "name": "Універсал",
+          "slug": "wagon"
+        }
+      ]
+    }
+  ]
+]
