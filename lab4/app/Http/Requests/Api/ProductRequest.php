@@ -28,6 +28,7 @@ class ProductRequest extends FormRequest
             'contact_email' => ['required', 'email', 'max:255'],
             'status' => ['required', 'string', 'max:255'],
             'published_at' => ['required', 'date_format:Y-m-d'],
+            /** @var array<string, mixed> */
             'attributes' => ['required', 'array'],
         ];
     }

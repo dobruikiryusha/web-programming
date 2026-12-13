@@ -950,11 +950,8 @@
                         "format": "date"
                     },
                     "attributes": {
-                        "type": "array",
-                        "items": {
-                            "type": "string"
-                        },
-                        "minItems": 1
+                        "type": "object",
+                        "additionalProperties": {}
                     }
                 },
                 "required": [
