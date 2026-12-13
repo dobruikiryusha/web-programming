@@ -1049,10 +1049,8 @@
                         "format": "date"
                     },
                     "attributes": {
-                        "type": "array",
-                        "items": {
-                            "type": "string"
-                        }
+                        "type": "object",
+                        "additionalProperties": {}
                     }
                 },
                 "title": "UpdateProductRequest"
